@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "codex": {
+      "command": "/home/tnish/.nvm/versions/node/v24.15.0/bin/codex",
+      "args": [
+        "mcp-server"
+      ]
+    }
+  }
+}
